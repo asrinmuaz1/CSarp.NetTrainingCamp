@@ -1,0 +1,10 @@
+C:\Users\Lab4-11\Desktop\Asrın muaz Çeliktenyıldız\proje2\proje2\bin\Debug\proje2.exe.config
+C:\Users\Lab4-11\Desktop\Asrın muaz Çeliktenyıldız\proje2\proje2\bin\Debug\proje2.exe
+C:\Users\Lab4-11\Desktop\Asrın muaz Çeliktenyıldız\proje2\proje2\bin\Debug\proje2.pdb
+C:\Users\Lab4-11\Desktop\Asrın muaz Çeliktenyıldız\proje2\proje2\obj\Debug\proje2.csproj.AssemblyReference.cache
+C:\Users\Lab4-11\Desktop\Asrın muaz Çeliktenyıldız\proje2\proje2\obj\Debug\proje2.Form1.resources
+C:\Users\Lab4-11\Desktop\Asrın muaz Çeliktenyıldız\proje2\proje2\obj\Debug\proje2.Properties.Resources.resources
+C:\Users\Lab4-11\Desktop\Asrın muaz Çeliktenyıldız\proje2\proje2\obj\Debug\proje2.csproj.GenerateResource.cache
+C:\Users\Lab4-11\Desktop\Asrın muaz Çeliktenyıldız\proje2\proje2\obj\Debug\proje2.csproj.CoreCompileInputs.cache
+C:\Users\Lab4-11\Desktop\Asrın muaz Çeliktenyıldız\proje2\proje2\obj\Debug\proje2.exe
+C:\Users\Lab4-11\Desktop\Asrın muaz Çeliktenyıldız\proje2\proje2\obj\Debug\proje2.pdb
